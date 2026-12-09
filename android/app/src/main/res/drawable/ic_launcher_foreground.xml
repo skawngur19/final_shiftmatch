@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Calendar top binding tabs -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,27h5c1.1,0 2,0.9 2,2v6h-9v-6c0,-1.1 0.9,-2 2,-2zM63,27h5c1.1,0 2,0.9 2,2v6h-9v-6c0,-1.1 0.9,-2 2,-2z" />
+    <!-- Calendar body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,33h40c3.3,0 6,2.7 6,6v34c0,3.3 -2.7,6 -6,6H34c-3.3,0 -6,-2.7 -6,-6V39c0,-3.3 2.7,-6 6,-6z" />
+    <!-- Calendar header accent -->
+    <path
+        android:fillColor="#D9D1FF"
+        android:pathData="M34,33h40c3.3,0 6,2.7 6,6v7H28v-7c0,-3.3 2.7,-6 6,-6z" />
+    <!-- Clock outer ring -->
+    <path
+        android:fillColor="#5B3DF5"
+        android:pathData="M54,49a12,12 0 1,0 0,24a12,12 0 1,0 0,-24z" />
+    <!-- Clock inner face -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,52a9,9 0 1,0 0,18a9,9 0 1,0 0,-18z" />
+    <!-- Clock hands -->
+    <path
+        android:strokeColor="#5B3DF5"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M54,55v6l4.2,2.5" />
+    <!-- Speed lines on left -->
+    <path
+        android:strokeColor="#E2DCFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M19,49h6M16,56h9M20,63h5" />
+</vector>
